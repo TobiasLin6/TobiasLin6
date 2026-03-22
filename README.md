@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi, I'm Tobias 👋
+I'm currently working on my github profile. More details coming soon!
+
+[Portfolio](https://www.tobiaslin.com) • [Email](mailto:tobias.lin@nyu.edu) • [LinkedIn](https://linkedin.com/in/tobias-lin)
 
 <!--
 **TobiasLin6/TobiasLin6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
